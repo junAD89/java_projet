@@ -14,32 +14,32 @@ Use Club_Video;
 
 ## ici le nom de la bdd "location"
 Create table location (
-n_location INT PRIMARY KEY,
+n_location INT AUTO_INCREMENT PRIMARY KEY,
 dateLocation DATE  NOT NULL
 );
 
 # code pour creer la bdd de "titre"
 
 Create table titre (
-n_titre INT PRIMARY KEY,
-nom_titre VARCHAR NOT NULL,
-auteur VARCHAR NOT NULL,
+n_titre INT AUTO_INCREMENT PRIMARY KEY,
+nom_titre VARCHAR(100) NOT NULL,
+auteur VARCHAR(100) NOT NULL
 );
 
 
 # code pour creer la bdd de "abonne"
 
-CREATE Table (
-n_abonne INT PRIMARY KEY,
-nom_abonne VARCHAR NOT NULL,
-addresse_abonne VARCHAR NOT  NULL,
+CREATE Table abonne (
+n_abonne INT AUTO_INCREMENT PRIMARY KEY,
+nom_abonne VARCHAR(100) NOT NULL,
+addresse_abonne VARCHAR(100) NOT  NULL
 );
 
 # code pour creer la bdd de "categorie"
 
-CREATE categorie (
-n_categorie INT PRIMARY KEY,
-libelle_categorie VARCHAR NOT  NULL,
+CREATE TABLE categorie (
+n_categorie INT AUTO_INCREMENT PRIMARY KEY,
+libelle_categorie VARCHAR(100) NOT  NULL
 );
 
 
